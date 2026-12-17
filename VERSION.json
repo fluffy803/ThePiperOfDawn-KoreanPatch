@@ -1,7 +1,7 @@
 {
  "built": "2026-12-17",
- "game_manifest_version": "2026-12-16-1105",
- "patch_version": "1.2.0",
+ "game_manifest_version": "2026-12-17-1131",
+ "patch_version": "1.2.1",
  "stats": {
   "Language": {
    "applied": 6564,
@@ -19,6 +19,6 @@
    "stale_skipped": 0
   }
  },
- "table_bundle": "cf6e806e71d6781d485d6d90f55d7bca",
- "table_content_crc": "6cb30a95"
+ "table_bundle": "c540c9e46d4b09e396f2f156feadcac9",
+ "table_content_crc": "337d08b5"
 }
